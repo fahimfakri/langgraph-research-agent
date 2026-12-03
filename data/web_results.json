@@ -1,0 +1,46 @@
+{
+  "_note": "Simulated web search results. Real URLs, but the snippets are a fixed offline dataset so the demo is reproducible.",
+  "langgraph": [
+    {
+      "title": "LangGraph documentation",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "snippet": "The official LangGraph docs cover building agents as graphs, with tutorials on tool calling, human-in-the-loop and multi-agent systems."
+    },
+    {
+      "title": "LangGraph persistence concepts",
+      "url": "https://langchain-ai.github.io/langgraph/concepts/persistence/",
+      "snippet": "LangGraph persistence uses checkpointers (in-memory, SQLite, Postgres) so a thread's state can be resumed, inspected, or rewound."
+    }
+  ],
+  "rag": [
+    {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (Lewis et al.)",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "snippet": "The original RAG paper combined a neural retriever with a sequence-to-sequence generator and improved results on open-domain question answering."
+    },
+    {
+      "title": "LangChain RAG tutorial",
+      "url": "https://python.langchain.com/docs/tutorials/rag/",
+      "snippet": "Current RAG tutorials show the standard pipeline: load documents, split into chunks, embed into a vector store, retrieve, then generate."
+    }
+  ],
+  "fine-tuning": [
+    {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models (Hu et al.)",
+      "url": "https://arxiv.org/abs/2106.09685",
+      "snippet": "LoRA freezes the original model weights and trains small low-rank matrices, cutting the number of trainable parameters dramatically."
+    },
+    {
+      "title": "Hugging Face PEFT library",
+      "url": "https://huggingface.co/docs/peft",
+      "snippet": "The PEFT library provides ready-made parameter-efficient fine-tuning methods such as LoRA for open models."
+    }
+  ],
+  "prompt-injection": [
+    {
+      "title": "OWASP Top 10 for LLM Applications",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "snippet": "OWASP lists prompt injection as the top risk for LLM applications and recommends privilege control and human approval for sensitive actions."
+    }
+  ]
+}
