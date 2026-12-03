@@ -83,6 +83,4 @@ $env:SIMULATE_WEB_OUTAGE="1"; python main.py
 
 ## Known topics
 
-LangGraph, RAG, fine-tuning, prompt injection. Add a new topic by adding a Markdown file in
-`data/documents/`, entries in `data/web_results.json`, and its keywords in `KNOWN_TOPICS`
-in `tools.py`.
+LangGraph, RAG, fine-tuning, prompt injection, APIs, and the author (try "Who built you?").
